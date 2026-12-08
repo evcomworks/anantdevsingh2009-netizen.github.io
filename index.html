@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anant Learning Hub — beginner-friendly programming courses, practical projects and learning notes.">
+  <meta name="theme-color" content="#10172a">
+  <title>Anant Learning Hub | Learn Skills. Build Knowledge.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Anant Learning Hub home">
+      <span class="brand-mark">AL</span>
+      <span>ANANT <b>LEARNING HUB</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#courses">Courses</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#premium">Premium zone</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">A STUDENT-LED LEARNING SPACE</span>
+        <h1>Learn skills.<br><span>Build knowledge.</span><br>Create your future.</h1>
+        <p>Beginner-friendly programming lessons, practical projects and concise study notes — designed to help you learn one step at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#courses">Explore courses</a>
+          <a class="button secondary" href="#how">How premium works</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Start with the free lessons. Upgrade only when you're ready.</div>
+      </div>
+      <div class="hero-art" aria-label="Programming learning illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-top"><i></i><i></i><i></i><span>learning.js</span></div>
+          <pre><span class="code-purple">const</span> future = {
+  skills: [<span class="code-green">"Java"</span>,
+           <span class="code-green">"JavaScript"</span>,
+           <span class="code-green">"Python"</span>],
+  practice: <span class="code-orange">true</span>
+};
+
+<span class="code-blue">learn</span>(future);</pre>
+          <div class="code-footer"><span>● LESSON 01</span><span>KEEP LEARNING ↗</span></div>
+        </div>
+        <div class="float-card float-top">⌘ <b>Learn by doing</b></div>
+        <div class="float-card float-bottom">✦ <b>Small steps. Real skills.</b></div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Learning features">
+      <div><strong>04</strong><span>Starter topics</span></div>
+      <div><strong>01</strong><span>Step-by-step approach</span></div>
+      <div><strong>∞</strong><span>Room to grow</span></div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE LEARNING LIBRARY</span><h2>Choose your next skill.</h2></div>
+        <p>Explore each topic, read the syllabus and preview a lesson before deciding.</p>
+      </div>
+      <div class="course-grid" id="courseGrid"></div>
+    </section>
+
+    <section class="premium-band" id="premium">
+      <div>
+        <span class="eyebrow light">PREMIUM LEARNING ZONE</span>
+        <h2>Go beyond the basics.</h2>
+        <p>Each premium topic is planned to include structured lessons, coding examples, practice tasks, a mini-project and downloadable notes.</p>
+      </div>
+      <div class="price-panel">
+        <span class="price-label">Planned introductory price</span>
+        <div class="price">₹5 <small>/ course</small></div>
+        <p>Payment is handled by a parent/guardian. Access is shared only after they verify the payment.</p>
+        <a class="button light-button" href="#how">See how it works</a>
+      </div>
+    </section>
+
+    <section class="section process-section" id="how">
+      <div class="section-heading">
+        <div><span class="eyebrow">SIMPLE & TRANSPARENT</span><h2>How premium access works.</h2></div>
+        <p>No automatic payment claims. A guardian checks each payment and shares the course materials.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span>01</span><h3>Choose a course</h3><p>Read the course outline and decide which topic you want to study.</p></article>
+        <article class="step"><span>02</span><h3>Ask your guardian</h3><p>Your parent/guardian manages the payment account and confirms the current price.</p></article>
+        <article class="step"><span>03</span><h3>Payment is checked</h3><p>The guardian checks the payment in their own payment app. Never share a UPI PIN or OTP.</p></article>
+        <article class="step"><span>04</span><h3>Receive the materials</h3><p>After verification, the guardian shares the relevant lessons and notes with you.</p></article>
+      </div>
+      <div class="payment-notice">
+        <div class="notice-icon">₹</div>
+        <div><b>Guardian-managed payments</b><p>The live UPI QR/payment option has intentionally not been activated in this starter version. Add it only after a parent/guardian has set up and approved a suitable payment arrangement.</p></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-badge">ALH<span>✦</span></div>
+      <div><span class="eyebrow">ABOUT THE HUB</span><h2>Knowledge should feel approachable.</h2><p>Anant Learning Hub is a learning project focused on digital skills, programming fundamentals and practical understanding. The aim is to make new topics easier for beginners through clear explanations and hands-on practice.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">AL</span><span>ANANT <b>LEARNING HUB</b></span></a>
+    <p>Learn responsibly. Practise safely. Keep creating.</p>
+    <small>© <span id="year"></span> Anant Learning Hub. Educational project.</small>
+  </footer>
+
+  <dialog id="courseDialog" class="course-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
